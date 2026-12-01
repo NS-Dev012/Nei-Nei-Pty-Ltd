@@ -124,7 +124,7 @@ function Contact() {
               <div className="mt-8 space-y-4">
 
                 {/* Phone */}
-                <a
+                {/* <a
                   href="tel:0765683130"
                   className="group flex items-start gap-4 rounded-xl border border-gray-200 bg-white p-5 shadow-sm transition-all hover:-translate-y-1 hover:border-[#C9A227]/50 hover:shadow-md"
                 >
@@ -145,7 +145,7 @@ function Contact() {
                       Call us for enquiries and quotations
                     </p>
                   </div>
-                </a>
+                </a> */}
 
                 {/* Email */}
                 <a
@@ -162,7 +162,7 @@ function Contact() {
                     </p>
 
                     <p className="mt-1 break-all font-semibold text-[#0B1F3A]">
-                      delina@neinei.co.za
+                      info@neinei.co.za
                     </p>
 
                     <p className="mt-1 text-sm text-gray-500">
@@ -218,7 +218,7 @@ function Contact() {
               </div>
 
               {/* WhatsApp */}
-              <a
+              {/* <a
                 href="https://wa.me/27837208184"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -226,7 +226,7 @@ function Contact() {
               >
                 <MessageCircle size={22} />
                 Chat With Us on WhatsApp
-              </a>
+              </a> */}
 
             </div>
 
@@ -466,20 +466,20 @@ function Contact() {
           <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
 
             <a
-              href="mailto:delina@neinei.co.za"
+              href="mailto:info@neinei.co.za"
               className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#C9A227] px-6 py-3 font-bold text-[#0B1F3A] transition hover:bg-[#b58f1e]"
             >
               <Mail size={19} />
               Email NEI-NEI
             </a>
 
-            <a
-              href="tel:0765683130"
+            {/* <a
+              href="tel:0837208184"
               className="inline-flex items-center justify-center gap-2 rounded-lg border-2 border-[#0B1F3A] px-6 py-3 font-bold text-[#0B1F3A] transition hover:bg-[#0B1F3A] hover:text-white"
             >
               <Phone size={19} />
               Call Us
-            </a>
+            </a> */}
 
           </div>
         </div>

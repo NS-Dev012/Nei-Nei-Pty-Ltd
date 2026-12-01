@@ -1,3 +1,4 @@
+
 import Hero from "../components/home/Hero";
 import AboutPreview from "../components/home/AboutPreview";
 import ProductCategories from "../components/home/ProductCategories";
@@ -13,22 +14,16 @@ import {
   Handshake,
 } from "lucide-react";
 
-import { FaWhatsapp } from "react-icons/fa";
-
 function Home() {
   return (
     <>
-      {/* =====================================================
-          HERO
-      ====================================================== */}
+      {/* HERO */}
       <Hero />
 
-      {/* =====================================================
-          TRUST & COMPANY HIGHLIGHTS
-      ====================================================== */}
+      {/* TRUST & COMPANY HIGHLIGHTS */}
       <section className="border-b border-slate-200 bg-white">
         <div className="mx-auto grid max-w-7xl grid-cols-2 md:grid-cols-4">
-          
+
           {/* B-BBEE */}
           <div className="flex items-center gap-3 border-b border-r border-slate-200 px-5 py-6 md:border-b-0">
             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#0B1F3A]">
@@ -96,53 +91,23 @@ function Home() {
         </div>
       </section>
 
-      {/* =====================================================
-          ABOUT PREVIEW
-      ====================================================== */}
+      {/* ABOUT PREVIEW */}
       <AboutPreview />
 
-      {/* =====================================================
-          PRODUCT CATEGORIES
-      ====================================================== */}
+      {/* PRODUCT CATEGORIES */}
       <ProductCategories />
 
-      {/* =====================================================
-          WHY CHOOSE US
-      ====================================================== */}
+      {/* WHY CHOOSE US */}
       <WhyChooseUs />
 
-      {/* =====================================================
-          INDUSTRIES WE SERVE
-      ====================================================== */}
+      {/* INDUSTRIES WE SERVE */}
       <IndustriesPreview />
 
-      {/* =====================================================
-          SUPPLY AREAS
-      ====================================================== */}
+      {/* SUPPLY AREAS */}
       <SupplyAreas />
 
-      {/* =====================================================
-          FINAL CALL TO ACTION
-      ====================================================== */}
+      {/* FINAL CALL TO ACTION */}
       <CTA />
-
-      {/* =====================================================
-          FLOATING WHATSAPP BUTTON
-      ====================================================== */}
-      <a
-        href="https://wa.me/27765683130"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Chat with NEI-NEI on WhatsApp"
-        className="group fixed bottom-6 right-6 z-[60] flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-xl transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:shadow-2xl sm:bottom-7 sm:right-7 sm:h-16 sm:w-16"
-      >
-        <FaWhatsapp className="text-3xl sm:text-4xl" />
-
-        {/* Tooltip */}
-        <span className="pointer-events-none absolute right-full mr-3 hidden whitespace-nowrap rounded-lg bg-[#0B1F3A] px-4 py-2 text-xs font-semibold text-white opacity-0 shadow-lg transition-opacity duration-300 group-hover:opacity-100 sm:block">
-          Chat with us on WhatsApp
-        </span>
-      </a>
     </>
   );
 }

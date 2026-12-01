@@ -176,7 +176,7 @@ function Footer() {
             <div className="space-y-4 text-sm text-gray-300">
 
               {/* Phone */}
-              <a
+              {/* <a
                 href="tel: 083 720 8184"
                 className="flex items-start gap-3 transition-colors hover:text-white"
               >
@@ -186,7 +186,7 @@ function Footer() {
                 />
 
                 <span> 083 720 8184 </span>
-              </a>
+              </a> */}
 
               {/* Email */}
               <a
@@ -254,7 +254,7 @@ function Footer() {
             </a>
 
             {/* WhatsApp */}
-            <a
+            {/* <a
               href="https://wa.me/ 27837208184"
               target="_blank"
               rel="noreferrer"
@@ -262,7 +262,7 @@ function Footer() {
               className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 transition-all hover:border-[#C9A227] hover:bg-[#C9A227] hover:text-[#0B1F3A]"
             >
               <MessageCircle size={18} />
-            </a>
+            </a> */}
 
           </div>
         </div>

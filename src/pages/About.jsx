@@ -1186,8 +1186,8 @@ function About() {
 
           <div className="mt-7 flex flex-col items-center justify-center gap-2 text-sm text-gray-400 sm:flex-row sm:gap-6">
             <span> Gauteng</span>
-            <span className="hidden text-[#C9A227] sm:block">•</span>
-            <span>083 720 8184</span>
+            {/* <span className="hidden text-[#C9A227] sm:block">•</span>
+            <span>083 720 8184</span> */}
             <span className="hidden text-[#C9A227] sm:block">•</span>
             <span>info@neinei.co.za</span>
           </div>
